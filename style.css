@@ -5,8 +5,8 @@ img{
 body{
     text-align: center;
     font-family:Verdana, Geneva, Tahoma, sans-serif;
-    background: red;
-    color: purple;
+    background: rgb(88, 173, 239);
+    color: rgb(71, 252, 231);
     text-align: left;
     
 }
@@ -27,4 +27,22 @@ body{
 .p3{
     text-align: center;
     font-size: 23px;
+}
+
+.h2{
+    color: rgb(29, 246, 185)
+}
+
+.img2{
+    width:400px;
+    height: 500px;
+}
+
+.img3{
+    height: 600px;
+    width: 450px;
+}
+
+.img4{
+    width: 500px;
 }
